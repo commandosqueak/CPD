@@ -1,0 +1,42 @@
+
+---
+
+# Project templates (folder-per-project)
+
+## 9) Template - Project Overview.md
+```markdown
+---
+type: project
+status: active   # active / paused / done
+area: {{AREA}}
+created: {{DATE}}
+target: {{TARGET_DATE}}
+tags: [project]
+---
+
+# {{PROJECT NAME}}
+
+## Why this matters
+- 
+
+## Definition of Done
+- [ ] 
+
+## Next 3 actions (keep tiny)
+- [ ] 
+- [ ] 
+- [ ] 
+
+## Milestones
+- [ ] 
+- [ ] 
+- [ ] 
+
+## Links / resources
+- 
+
+## Risks / blockers
+- 
+
+## Notes (quick capture)
+- 

@@ -1,0 +1,30 @@
+# =========================
+# OS / editor junk
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.swp
+*.swo
+*.tmp
+*.bak
+*.log
+*~
+
+/.idea/
+/.vscode/
+
+# =========================
+# Obsidian: local-only state
+# =========================
+/.obsidian/cache/
+/.obsidian/workspace*.json
+/.trash/
+/.obsidian/plugins/
+
+# =========================
+# Optional: keep public repo clean
+# (ignore attachments if you don't want them in the template)
+# =========================
+/90 - System/10 - Attachments/
